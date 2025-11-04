@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UNITY Bank</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body, html {
+      height: 100vh;
+      width: 100%;
+      overflow: hidden;
+      background: linear-gradient(135deg, #0a0f2c, #122b49);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .container {
+      display: flex;
+      width: 100%;
+      height: 100vh;
+    }
+
+    /* LEFT SIDE IMAGE */
+    .left {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: transparent;
+    }
+
+    .left img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      animation: float 4s ease-in-out infinite;
+      filter: drop-shadow(0 0 25px rgba(0, 255, 255, 0.3));
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-15px); }
+    }
+
+    /* RIGHT SIDE CONTENT */
+    .right {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-evenly; /* evenly spaced content */
+      color: white;
+      padding: 60px 80px;
+      animation: fadeIn 1.5s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateX(30px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+
+    h1 {
+      font-size: 3.2rem;
+      font-weight: 700;
+      color: #00bcd4;
+      letter-spacing: 1px;
+    }
+
+    .tagline {
+      font-size: 1.4rem;
+      color: #b8c7d9;
+      margin-top: -10px;
+    }
+
+    .desc {
+      font-size: 1.05rem;
+      color: #b0b0b0;
+      max-width: 450px;
+      line-height: 1.7;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 25px;
+      margin-top: 10px;
+    }
+
+    .btn {
+      padding: 13px 38px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s ease;
+    }
+
+    .btn-primary {
+      background: #00bcd4;
+      color: #fff;
+      box-shadow: 0 0 18px rgba(0, 188, 212, 0.6);
+    }
+
+    .btn-primary:hover {
+      background: #0097a7;
+      box-shadow: 0 0 28px rgba(0, 188, 212, 0.9);
+      transform: scale(1.07);
+    }
+
+    .btn-outline {
+      border: 2px solid #00bcd4;
+      color: #00bcd4;
+      background: transparent;
+    }
+
+    .btn-outline:hover {
+      background: #00bcd4;
+      color: #fff;
+      box-shadow: 0 0 25px rgba(0, 188, 212, 0.8);
+      transform: scale(1.07);
+    }
+
+    @media (max-width: 900px) {
+      .container {
+        flex-direction: column;
+        text-align: center;
+      }
+      .right {
+        padding: 40px;
+        justify-content: center;
+        align-items: center;
+      }
+      .desc {
+        margin: 20px auto;
+      }
+      .buttons {
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="left">
+      <img src="https://static.vecteezy.com/system/resources/previews/017/218/014/non_2x/3d-business-idea-for-money-banking-financial-concept-free-png.png" alt="Bank Image">
+    </div>
+
+    <div class="right">
+      <h1>🏦 UNITY Bank</h1>
+      <p class="tagline">Simple | Secure | Smart</p>
+      <p class="desc">Experience seamless banking with advanced security, effortless transactions, and modern digital convenience — all in one platform.</p>
+      <div class="buttons">
+        <a href="login.jsp" class="btn btn-primary">Login</a>
+        <a href="signup.html" class="btn btn-outline">Sign Up</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
